@@ -1,0 +1,104 @@
+.placeNavbar{
+    width: 100%;
+    height: 62px;
+    background-color: #fff;
+    /* background-color: #212121; */
+    top: 0;
+    left: 0;
+    position: fixed;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    color: #000;
+    z-index: 2;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.underNavbar{
+    width: 100%;
+    height: 63px;
+    z-index: 3;
+    color: #ffffff;
+}
+
+.links{
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.links div{
+    margin: 0px 0px 0px 20px;
+}
+
+.enter{
+    margin: 0px 50px 0px 0px;
+}
+
+.logo{
+    margin: 0px 0px 0px 50px;
+    font-family: "Kanit", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 1.5rem;
+    cursor: pointer;
+}
+
+.language{
+    display: flex;
+    flex-direction: row;
+    margin: 0px 20px 0px 0px;
+
+}
+
+.buttonEnter{
+    padding: 5px 10px 5px 10px;
+    font-family: "Roboto";
+    font-size: 1rem;
+    border-radius: 8px;
+    background-color: rgb(50, 50, 50);
+    border: 1px solid rgb(50, 50, 50);
+    transition: 0.2s ease-in-out;
+    color: #fff;
+}
+
+/* .buttonEnter:hover{
+    background-color: rgb(30,120,255);
+    border: 1px solid rgb(30,120,255);
+} */
+
+.inp{
+    width: 250px;
+    height: 30px;
+    margin: 0px 0px 20px 0px;
+    font-family: "Roboto";
+    font-size: 1.05rem;
+    padding: 0px 0px 0px 5px;
+    border-radius: 10px;
+    border: 1px solid #bdbdbd;
+}
+
+.enterInComp{
+    border: 1px solid rgb(50, 50, 50);
+    background-color: rgb(50, 50, 50);
+    border-radius: 5px;
+    color: #fff;
+    padding: 3px 6px;
+    font-family: "Roboto";
+    font-size: 1.05rem;
+    width: 100%;
+}
+
+.line{
+    margin: 20px 0px 10px 0px;
+    width: 200;
+    border: 1px solid rgba(67, 67, 67, 0.235);
+}
+
+.links{
+    text-decoration: none;
+    cursor: pointer;
+    color: black;
+    font-family: "Roboto";
+    font-size: 0.9rem;
+}

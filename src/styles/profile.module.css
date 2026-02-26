@@ -1,0 +1,37 @@
+.profile_block{
+    margin: 20px 0px 0px 100px;
+}
+
+.textForProf{
+    font-family: "Roboto";
+    font-size: 1.15rem;
+    margin: 0px 0px 30px 0px;
+    padding: 0px 0px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.profInp{
+    width: 400px;
+    margin: 0px 0px 10px 0px;
+    padding: 0px 5px;
+    border-radius: 5px;
+    border: 1px solid #bdbdbd;
+    font-family: "Roboto";
+    font-size: 1.2rem;
+    margin: 5px 0px 0px 0px;
+}
+
+.changePassword{
+    font-family: "Roboto";
+    font-size: 1.2rem;
+    padding: 10px 20px 10px 20px;
+    border-radius: 10px;
+    background-color: rgb(30,144,255);
+    color: #fff;
+    border: 1px solid rgb(30,144,255);
+    transition: 0.2s ease-in-out;
+    margin: 0px 0px 0px 0px;
+    cursor: pointer;
+}

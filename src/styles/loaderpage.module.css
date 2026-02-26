@@ -1,0 +1,148 @@
+.profile{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+}
+
+.Title{
+    width: 100%;
+    height: 65px;
+    border-bottom: 1px solid black;
+    display: flex;
+    font-family: "Kanit", sans-serif;
+    font-weight: 900;
+    font-style: normal;
+    font-size: 3rem;
+    text-align: center;
+    justify-content: center;
+}
+
+.profile_block{
+    margin: 40px 0px 0px 0px;
+}
+
+.textForProf{
+    font-family: "Roboto";
+    font-size: 1.15rem;
+    margin: 0px 0px 30px 0px;
+    padding: 0px 0px 0px 0px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.profInp{
+    width: 400px;
+    font-family: "Roboto";
+    font-size: 1.2rem;
+    margin: 5px 0px 0px 0px;
+}
+
+.changePassword{
+    font-family: "Roboto";
+    font-size: 1.5rem;
+    padding: 10px 20px 10px 20px;
+    border-radius: 10px;
+    background-color: rgb(30,144,255);
+    color: #fff;
+    border: 1px solid rgb(30,144,255);
+    transition: 0.2s ease-in-out;
+    margin: 0px 0px 0px 0px;
+    cursor: pointer;
+}
+
+.changePassword:hover{
+    background-color: rgb(30,120,255);
+    border: 1px solid rgb(30,120,255);
+}
+
+.task{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+.load{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+.filter_block{
+    width: 100%;
+    height: 65px;
+    border-bottom: 1px solid black;
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+
+.filter{
+    margin: 0px 10px 10px 0px;
+    border: 1px solid;
+    padding: 5px 10px 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.select_filter{
+    position: absolute;
+    width: auto;
+    height: auto;
+    background-color: #fff;
+    right: 40px;
+    top: 60px;
+    /* добавить тень */
+    border: 1px solid;
+    display: flex;
+    flex-direction: column;
+}
+
+.filter_content{
+    padding: 2.5px 8px 2.5px 8px;
+}
+
+.filter_content:hover{
+    background-color: #bababa;
+    transition: 0.5s ease;
+    cursor: pointer;
+    user-select: none;
+}
+
+.newOrders{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.order{
+    font-family: "Roboto";
+    display: flex;
+    flex-direction: column;
+    border: 3px solid black;
+    width: 300px;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px 0px 15px 40px;
+}
+
+.order_header{
+    text-align: center;
+    font-weight: 700;
+    margin: 5px 0px 10px 0px;
+}
+
+.order_content{
+    flex:1;
+    padding: 0px 5px 0px 5px;
+}
+
+.accept{
+    padding: 5px 10px 5px 10px;
+    margin: 0px 0px 10px 10px;
+    border-radius: 3px;
+    background-color: rgb(30,144,255);
+    border: 1px solid rgb(30,144,255);
+    color: #fff;
+}

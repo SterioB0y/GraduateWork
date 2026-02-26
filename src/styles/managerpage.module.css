@@ -1,0 +1,79 @@
+.profile{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.task{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+.transportation{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+.carpark{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+}
+
+.allCars{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.car{
+    font-family: "Roboto";
+    display: flex;
+    flex-direction: column;
+    border: 3px solid black;
+    width: 270px;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px 0px 15px 40px;
+}
+
+.car_header{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-weight: 700;
+    margin: 5px 0px 10px 0px;
+}
+
+.car_content{
+    margin: 10px 0px 0px 0px;
+    padding: 0px 5px 0px 5px;
+    flex:1;
+}
+
+.car_footer{
+    padding: 0px 5px 0px 5px;
+}
+
+.deleteCar{
+    background-color: rgb(255, 30, 30);
+    border: 1px solid rgb(255, 30, 30);
+    color: #fff;
+    font-size: 1.05rem;
+    padding: 3px 9px;
+    margin: 10px 0px 5px 0px;
+    border-radius: 5px;
+}
+
+.enterCar{
+    background-color: rgb(43, 240, 22);
+    border: 1px solid rgb(43, 240, 22);
+    color: #fff;
+    font-size: 1.05rem;
+    padding: 3px 9px;
+    margin: 10px 10px 5px 0px;
+    border-radius: 5px;
+}

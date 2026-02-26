@@ -1,0 +1,35 @@
+.menu_content{
+    position: fixed;
+    margin: 10px 0px 0px 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.image{
+    width: 50px;
+    margin: 0px 0px 5px 0px;
+    position: relative;
+    cursor: pointer;
+}
+
+.menu{
+    width: 50px;
+    margin: 0px 0px 5px 0px;
+}
+
+.icons{
+    transition: transform 0.5s ease-in-out;
+    transform: translateY(-200px);
+    z-index: 4;
+}
+
+.icons_active{
+    transition: transform 0.5s ease-in-out;
+    transform: translateY(0px);
+    z-index: 4;
+}
+
+.menu_icon{
+    z-index: 5;
+    cursor: pointer;
+}
